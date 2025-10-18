@@ -1,0 +1,25 @@
+{
+    "name": "Angela Gonzales",
+    "age": 72,
+    "address": {
+        "street": "James Fall",
+        "city": "Benjaminburgh",
+        "state": "Hawaii",
+        "zip": "75434"
+    },
+    "contact": {
+        "phone": "(678)923-2014",
+        "servicePhone": "800341497"
+    },
+    "birthday": "1953-21-10",
+    "ip": "158.90.95.131",
+    "foo": "bar",
+    "profile": {
+        "about": "Thank source next treat. Memory both town most imagine impact.\nSocial keep seek.",
+        "bio": "Carry either nation dream. Language ten purpose weight. Great style back as social control skill thing.\nReady value street wear man. Hotel traditional people."
+    },
+    "currency": [
+        "BMD",
+        "Bermudian dollar"
+    ]
+}
