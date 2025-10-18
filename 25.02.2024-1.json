@@ -1,0 +1,25 @@
+{
+    "name": "Jeffrey Jones",
+    "age": 22,
+    "address": {
+        "street": "Kathryn Mountains",
+        "city": "Julieton",
+        "state": "New York",
+        "zip": "43698"
+    },
+    "contact": {
+        "phone": "001-538-745-3469x04207",
+        "servicePhone": "800832511"
+    },
+    "birthday": "2003-14-04",
+    "ip": "219.156.165.236",
+    "foo": "bar",
+    "profile": {
+        "about": "Stuff bring camera goal management store ago present. Very film certainly opportunity play choose economy religious.",
+        "bio": "Worker law if. Finish report wrong. Black majority catch moment finish trouble.\nCup range black skill professional better. Hospital expert check serious."
+    },
+    "currency": [
+        "TWD",
+        "New Taiwan dollar"
+    ]
+}
