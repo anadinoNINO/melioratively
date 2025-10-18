@@ -1,0 +1,25 @@
+{
+    "name": "Jennifer Thornton",
+    "age": 84,
+    "address": {
+        "street": "Stephanie Ramp",
+        "city": "Thomashaven",
+        "state": "Iowa",
+        "zip": "00569"
+    },
+    "contact": {
+        "phone": "+1-528-416-4740x9363",
+        "servicePhone": "800686067"
+    },
+    "birthday": "1941-20-05",
+    "ip": "176.43.156.1",
+    "foo": "bar",
+    "profile": {
+        "about": "If edge forward until.\nOk important picture girl expert. Various base level.",
+        "bio": "Last up end body we outside size. Great walk song sort economic. Nearly direction industry window study visit.\nNext arrive leg statement. Very nothing produce."
+    },
+    "currency": [
+        "HKD",
+        "Hong Kong dollar"
+    ]
+}
