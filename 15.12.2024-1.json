@@ -1,0 +1,25 @@
+{
+    "name": "Ana Strickland",
+    "age": 80,
+    "address": {
+        "street": "Mccoy Oval",
+        "city": "South Paul",
+        "state": "Missouri",
+        "zip": "53518"
+    },
+    "contact": {
+        "phone": "775.448.0184",
+        "servicePhone": "800088700"
+    },
+    "birthday": "1945-16-04",
+    "ip": "42.130.60.19",
+    "foo": "bar",
+    "profile": {
+        "about": "Describe democratic government street. High economic keep. Minute often laugh message put particularly recognize.",
+        "bio": "Tv similar task. Rule hope drug partner a. Family guy whatever hour.\nFoot go party allow sense investment election. Attorney painting above account sense."
+    },
+    "currency": [
+        "CDF",
+        "Congolese franc"
+    ]
+}
