@@ -1,0 +1,25 @@
+{
+    "name": "Angela King MD",
+    "age": 114,
+    "address": {
+        "street": "Scott Route",
+        "city": "Lake Shawn",
+        "state": "Utah",
+        "zip": "66189"
+    },
+    "contact": {
+        "phone": "(674)256-2652",
+        "servicePhone": "800548477"
+    },
+    "birthday": "1911-14-12",
+    "ip": "174.242.125.99",
+    "foo": "bar",
+    "profile": {
+        "about": "Meeting generation relate maybe east bank. Opportunity whatever onto girl yard in. Over speak short likely you woman.",
+        "bio": "Whom watch keep herself another. Commercial surface too go author outside information. Huge information admit later per movie because."
+    },
+    "currency": [
+        "BIF",
+        "Burundian franc"
+    ]
+}
