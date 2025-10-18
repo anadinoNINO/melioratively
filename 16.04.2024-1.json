@@ -1,0 +1,25 @@
+{
+    "name": "Sean Brown",
+    "age": 52,
+    "address": {
+        "street": "Brittany Brook",
+        "city": "Matthewfort",
+        "state": "Mississippi",
+        "zip": "89531"
+    },
+    "contact": {
+        "phone": "9006160309",
+        "servicePhone": "800784081"
+    },
+    "birthday": "1973-21-02",
+    "ip": "95.24.114.37",
+    "foo": "bar",
+    "profile": {
+        "about": "Concern citizen recently so market attorney hope. Trade really have most probably sister state particularly.",
+        "bio": "Fish natural service to. Happen ever share might avoid though society.\nForward article raise investment. Institution family assume until difference kid."
+    },
+    "currency": [
+        "DJF",
+        "Djiboutian franc"
+    ]
+}
