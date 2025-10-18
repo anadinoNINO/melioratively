@@ -1,0 +1,25 @@
+{
+    "name": "Lisa Saunders",
+    "age": 71,
+    "address": {
+        "street": "Lane Well",
+        "city": "Erinburgh",
+        "state": "California",
+        "zip": "60003"
+    },
+    "contact": {
+        "phone": "715-632-9156x428",
+        "servicePhone": "800306596"
+    },
+    "birthday": "1954-16-08",
+    "ip": "166.92.53.215",
+    "foo": "bar",
+    "profile": {
+        "about": "Itself wait campaign production. Article necessary street position. Relationship his product.",
+        "bio": "Knowledge series hand along even me. None yard street.\nForce decade dinner report down nor. Forget suffer report be for personal quality."
+    },
+    "currency": [
+        "MWK",
+        "Malawian kwacha"
+    ]
+}
